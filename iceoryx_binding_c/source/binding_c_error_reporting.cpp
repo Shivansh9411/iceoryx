@@ -22,16 +22,5 @@ namespace iox
 const char* BINDING_C_ERROR_NAMES[] = {IOX_BINDING_C_ERRORS(IOX_CREATE_ERROR_STRING)};
 
 const char* asStringLiteral(const CBindingError error) noexcept
-{
-    auto end = static_cast<std::underlying_type<CBindingError>::type>(
-        CBindingError::DO_NOT_USE_AS_ERROR_THIS_IS_AN_INTERNAL_MARKER);
-    auto index = static_cast<std::underlying_type<CBindingError>::type>(error);
-    if (index >= end)
-    {
-        return "Unknown Error Code!";
-    }
-    // NOLINTJUSTIFICATION Bounds are checked and access is safe
-    // NOLINTNEXTLINE(cppcoreguidelines-pro-bounds-constant-array-index)
-    return BINDING_C_ERROR_NAMES[index];
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 } // namespace iox

@@ -64,38 +64,26 @@ enum class CBindingError : iox::er::ErrorCode::type
 const char* asStringLiteral(const CBindingError error) noexcept;
 
 inline log::LogStream& operator<<(log::LogStream& stream, CBindingError value) noexcept
-{
-    stream << asStringLiteral(value);
-    return stream;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 class CBindingErrorType
 {
   public:
     explicit CBindingErrorType(CBindingError code)
         : m_code(static_cast<iox::er::ErrorCode::type>(code))
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     static constexpr iox::er::ModuleId module()
-    {
-        return MODULE_ID;
-    }
+    { return {}; }
 
     iox::er::ErrorCode code() const
-    {
-        return m_code;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     const char* name() const
-    {
-        return asStringLiteral(static_cast<CBindingError>(m_code.value));
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     static const char* moduleName()
-    {
-        return "iceoryx_binding_c";
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     static constexpr iox::er::ModuleId MODULE_ID{iox::er::ModuleId::BINDING_C};
 
@@ -107,14 +95,10 @@ namespace er
 {
 
 inline CBindingErrorType toError(CBindingError code)
-{
-    return CBindingErrorType(code);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 inline ModuleId toModule(CBindingError)
-{
-    return CBindingErrorType::MODULE_ID;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // namespace er
 } // namespace iox

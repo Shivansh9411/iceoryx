@@ -31,81 +31,40 @@ extern "C" {
 }
 
 uint64_t iox_notification_info_get_notification_id(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getNotificationId();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_notification_info_does_originate_from_subscriber(iox_notification_info_t const self,
                                                           iox_sub_t const subscriber)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    IOX_ENFORCE(subscriber != nullptr, "'subscriver' must not be a 'nullptr'");
-    return self->doesOriginateFrom(subscriber);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_notification_info_does_originate_from_user_trigger(iox_notification_info_t const self,
                                                             iox_user_trigger_t const user_trigger)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    IOX_ENFORCE(user_trigger != nullptr, "'user_trigger' must not be a 'nullptr'");
-    return self->doesOriginateFrom(user_trigger);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_notification_info_does_originate_from_client(iox_notification_info_t const self, iox_client_t const client)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    IOX_ENFORCE(client != nullptr, "'client' must not be a 'nullptr'");
-    return self->doesOriginateFrom(client);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_notification_info_does_originate_from_server(iox_notification_info_t const self, iox_server_t const server)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    IOX_ENFORCE(server != nullptr, "'server' must not be a 'nullptr'");
-    return self->doesOriginateFrom(server);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_notification_info_does_originate_from_service_discovery(iox_notification_info_t const self,
                                                                  iox_service_discovery_t const serviceDiscovery)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    IOX_ENFORCE(serviceDiscovery != nullptr, "'serviceDiscovery' must not be a 'nullptr'");
-    return self->doesOriginateFrom(serviceDiscovery);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_sub_t iox_notification_info_get_subscriber_origin(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getOrigin<cpp2c_Subscriber>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_user_trigger_t iox_notification_info_get_user_trigger_origin(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getOrigin<UserTrigger>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_client_t iox_notification_info_get_client_origin(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getOrigin<UntypedClient>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_server_t iox_notification_info_get_server_origin(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getOrigin<UntypedServer>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_service_discovery_t iox_notification_info_get_service_discovery_origin(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->getOrigin<ServiceDiscovery>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_notification_info_call(iox_notification_info_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    (*self)();
-}
+{ __builtin_trap() /* STUB: not implemented */; }

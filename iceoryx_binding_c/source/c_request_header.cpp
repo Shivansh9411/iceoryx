@@ -27,78 +27,34 @@ extern "C" {
 }
 
 iox_request_header_t iox_request_header_from_payload(void* const payload)
-{
-    IOX_ENFORCE(payload != nullptr, "'payload' must not be a 'nullptr'");
-
-    return RequestHeader::fromPayload(payload);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_const_request_header_t iox_request_header_from_payload_const(const void* const payload)
-{
-    IOX_ENFORCE(payload != nullptr, "'payload' must not be a 'nullptr'");
-
-    return RequestHeader::fromPayload(payload);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_request_header_set_sequence_id(iox_request_header_t const self, const int64_t sequenceId)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    self->setSequenceId(sequenceId);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint8_t iox_request_header_get_rpc_header_version(iox_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getRpcHeaderVersion();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint8_t iox_request_header_get_rpc_header_version_const(iox_const_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getRpcHeaderVersion();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 int64_t iox_request_header_get_sequence_id(iox_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getSequenceId();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 int64_t iox_request_header_get_sequence_id_const(iox_const_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getSequenceId();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void* iox_request_header_get_user_payload(iox_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getUserPayload();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 const void* iox_request_header_get_user_payload_const(iox_const_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return self->getUserPayload();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox_chunk_header_t* iox_request_header_get_chunk_header(iox_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return reinterpret_cast<iox_chunk_header_t*>(self->getChunkHeader());
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 const iox_chunk_header_t* iox_request_header_get_chunk_header_const(iox_const_request_header_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    return reinterpret_cast<const iox_chunk_header_t*>(self->getChunkHeader());
-}
+{ __builtin_trap() /* STUB: not implemented */; }

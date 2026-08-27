@@ -28,32 +28,13 @@ extern "C" {
 }
 
 iox_user_trigger_t iox_user_trigger_init(iox_user_trigger_storage_t* self)
-{
-    if (self == nullptr)
-    {
-        IOX_LOG(Warn, "user trigger initialization skipped - null pointer provided for iox_user_trigger_storage_t");
-        return nullptr;
-    }
-    auto* me = new UserTrigger();
-    self->do_not_touch_me[0] = reinterpret_cast<uint64_t>(me);
-    return me;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_user_trigger_deinit(iox_user_trigger_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-
-    delete self;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_user_trigger_trigger(iox_user_trigger_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    self->trigger();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool iox_user_trigger_has_triggered(iox_user_trigger_t const self)
-{
-    IOX_ENFORCE(self != nullptr, "'self' must not be a 'nullptr'");
-    return self->hasTriggered();
-}
+{ __builtin_trap() /* STUB: not implemented */; }

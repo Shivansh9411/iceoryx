@@ -21,111 +21,67 @@ extern "C" {
 }
 
 uint32_t iox_cfg_max_publishers()
-{
-    return iox::MAX_PUBLISHERS;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_subscribers_per_publisher()
-{
-    return iox::MAX_SUBSCRIBERS_PER_PUBLISHER;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_chunks_allocated_per_publisher_simultaneously()
-{
-    return iox::MAX_CHUNKS_ALLOCATED_PER_PUBLISHER_SIMULTANEOUSLY;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint64_t iox_cfg_max_publisher_history()
-{
-    return iox::MAX_PUBLISHER_HISTORY;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_subscribers()
-{
-    return iox::MAX_SUBSCRIBERS;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_chunks_held_per_subscriber_simultaneously()
-{
-    return iox::MAX_CHUNKS_HELD_PER_SUBSCRIBER_SIMULTANEOUSLY;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_subscriber_queue_capacity()
-{
-    return iox::MAX_SUBSCRIBER_QUEUE_CAPACITY;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_condition_variables()
-{
-    return iox::MAX_NUMBER_OF_CONDITION_VARIABLES;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_notifiers_per_condition_variable()
-{
-    return iox::MAX_NUMBER_OF_NOTIFIERS;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_attachments_per_waitset()
-{
-    return iox::MAX_NUMBER_OF_ATTACHMENTS_PER_WAITSET;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_events_per_listener()
-{
-    return iox::MAX_NUMBER_OF_EVENTS_PER_LISTENER;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_mempools()
-{
-    return iox::MAX_NUMBER_OF_MEMPOOLS;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_shm_segments()
-{
-    return iox::MAX_SHM_SEGMENTS;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_memory_provider()
-{
-    return iox::MAX_NUMBER_OF_MEMORY_PROVIDER;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_number_of_memory_blocks_per_memory_provider()
-{
-    return iox::MAX_NUMBER_OF_MEMORY_BLOCKS_PER_MEMORY_PROVIDER;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_chunk_default_user_payload_alignment()
-{
-    return iox::CHUNK_DEFAULT_USER_PAYLOAD_ALIGNMENT;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_no_user_header_size()
-{
-    return iox::CHUNK_NO_USER_HEADER_SIZE;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_no_user_header_alignment()
-{
-    return iox::CHUNK_NO_USER_HEADER_ALIGNMENT;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_process_number()
-{
-    return iox::MAX_PROCESS_NUMBER;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_service_registry_capacity()
-{
-    return iox::SERVICE_REGISTRY_CAPACITY;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_findservice_result_size()
-{
-    return iox::MAX_FINDSERVICE_RESULT_SIZE;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint32_t iox_cfg_max_runtime_name_length()
-{
-    return iox::MAX_RUNTIME_NAME_LENGTH;
-}
+{ __builtin_trap() /* STUB: not implemented */; }

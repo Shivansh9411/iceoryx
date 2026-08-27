@@ -26,29 +26,10 @@ extern "C" {
 }
 
 void iox_runtime_init(const char* const name)
-{
-    IOX_ENFORCE(name != nullptr, "Runtime name is a nullptr!");
-    IOX_ENFORCE(strnlen(name, iox::MAX_RUNTIME_NAME_LENGTH + 1) <= MAX_RUNTIME_NAME_LENGTH,
-                "Runtime name has more than 100 characters!");
-
-    PoshRuntime::initRuntime(RuntimeName_t(iox::TruncateToCapacity, name));
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 uint64_t iox_runtime_get_instance_name(char* const name, const uint64_t nameLength)
-{
-    if (name == nullptr || nameLength == 0U)
-    {
-        return 0U;
-    }
-
-    auto instanceName = PoshRuntime::getInstance().getInstanceName();
-    std::strncpy(name, instanceName.c_str(), static_cast<size_t>(nameLength));
-    name[nameLength - 1U] = '\0'; // strncpy doesn't add a null-termination if destination is smaller than source
-
-    return instanceName.size();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_runtime_shutdown()
-{
-    PoshRuntime::getInstance().shutdown();
-}
+{ __builtin_trap() /* STUB: not implemented */; }

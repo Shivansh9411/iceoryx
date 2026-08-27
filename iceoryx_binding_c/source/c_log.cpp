@@ -23,29 +23,7 @@ extern "C" {
 using namespace iox::log;
 
 LogLevel toLogLevel(enum iox_LogLevel level)
-{
-    switch (level)
-    {
-    case Iceoryx_LogLevel_Off:
-        return LogLevel::Off;
-    case Iceoryx_LogLevel_Trace:
-        return LogLevel::Trace;
-    case Iceoryx_LogLevel_Debug:
-        return LogLevel::Debug;
-    case Iceoryx_LogLevel_Info:
-        return LogLevel::Info;
-    case Iceoryx_LogLevel_Warn:
-        return LogLevel::Warn;
-    case Iceoryx_LogLevel_Error:
-        return LogLevel::Error;
-    case Iceoryx_LogLevel_Fatal:
-        return LogLevel::Fatal;
-    default:
-        return LogLevel::Trace;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void iox_set_loglevel(enum iox_LogLevel level)
-{
-    iox::log::Logger::setLogLevel(toLogLevel(level));
-}
+{ __builtin_trap() /* STUB: not implemented */; }

@@ -17,29 +17,10 @@
 #include "iceoryx_binding_c/internal/cpp2c_publisher.hpp"
 
 cpp2c_Publisher::cpp2c_Publisher(cpp2c_Publisher&& rhs) noexcept
-{
-    *this = std::move(rhs);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 cpp2c_Publisher::~cpp2c_Publisher() noexcept
-{
-    if (m_portData)
-    {
-        iox::popo::PublisherPortUser(m_portData).destroy();
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 cpp2c_Publisher& cpp2c_Publisher::operator=(cpp2c_Publisher&& rhs) noexcept
-{
-    if (this != &rhs)
-    {
-        if (m_portData)
-        {
-            iox::popo::PublisherPortUser(m_portData).destroy();
-        }
-
-        m_portData = rhs.m_portData;
-        rhs.m_portData = nullptr;
-    }
-    return *this;
-}
+{ __builtin_trap() /* STUB: not implemented */; }

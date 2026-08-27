@@ -21,81 +21,28 @@
 using namespace iox::popo;
 
 cpp2c_Subscriber::~cpp2c_Subscriber() noexcept
-{
-    if (m_portData)
-    {
-        iox::popo::SubscriberPortUser(m_portData).destroy();
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void cpp2c_Subscriber::enableEvent(iox::popo::TriggerHandle&& triggerHandle,
                                    const iox::popo::SubscriberEvent subscriberEvent) noexcept
-{
-    switch (subscriberEvent)
-    {
-    case SubscriberEvent::DATA_RECEIVED:
-        m_trigger = std::move(triggerHandle);
-        iox::popo::SubscriberPortUser(m_portData)
-            .setConditionVariable(*m_trigger.getConditionVariableData(), m_trigger.getUniqueId());
-        break;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void cpp2c_Subscriber::disableEvent(const SubscriberEvent subscriberEvent) noexcept
-{
-    switch (subscriberEvent)
-    {
-    case SubscriberEvent::DATA_RECEIVED:
-        m_trigger.reset();
-        break;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void cpp2c_Subscriber::enableState(iox::popo::TriggerHandle&& triggerHandle,
                                    const iox::popo::SubscriberState subscriberState) noexcept
-{
-    switch (subscriberState)
-    {
-    case SubscriberState::HAS_DATA:
-        m_trigger = std::move(triggerHandle);
-        iox::popo::SubscriberPortUser(m_portData)
-            .setConditionVariable(*m_trigger.getConditionVariableData(), m_trigger.getUniqueId());
-        break;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void cpp2c_Subscriber::disableState(const SubscriberState subscriberState) noexcept
-{
-    switch (subscriberState)
-    {
-    case SubscriberState::HAS_DATA:
-        m_trigger.reset();
-        break;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 iox::popo::WaitSetIsConditionSatisfiedCallback
 cpp2c_Subscriber::getCallbackForIsStateConditionSatisfied(const SubscriberState subscriberState) const noexcept
-{
-    switch (subscriberState)
-    {
-    case SubscriberState::HAS_DATA:
-        return iox::popo::WaitSetIsConditionSatisfiedCallback(iox::in_place, *this, &cpp2c_Subscriber::hasSamples);
-    }
-
-    return iox::nullopt;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void cpp2c_Subscriber::invalidateTrigger(const uint64_t uniqueTriggerId) noexcept
-{
-    if (m_trigger.getUniqueId() == uniqueTriggerId)
-    {
-        iox::popo::SubscriberPortUser(m_portData).unsetConditionVariable();
-        m_trigger.invalidate();
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool cpp2c_Subscriber::hasSamples() const noexcept
-{
-    return iox::popo::SubscriberPortUser(m_portData).hasNewChunks();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
